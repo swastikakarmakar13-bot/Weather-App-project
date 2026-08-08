@@ -1,0 +1,118 @@
+body{
+    margin: 0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #0a164a,
+        #5d3585,
+        #7dcdd2
+    );
+    color: white;
+}
+.weatherApp{
+    margin:20px;
+    display: flex;
+    flex-direction: column;
+}
+.city-input{
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    font-weight: bold;
+    margin: 10px;
+    width: 300px;
+}
+.search-button{
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    background-color: #000000;
+    color: white;
+    cursor: pointer;
+}
+.search-button:hover{
+    background-color: #323232;
+}
+.card{
+    padding: 50px;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.279);
+}
+h1{
+    font-size: 3.5rem;
+    margin-top:0;
+    margin-bottom: 25px;
+}
+p{
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+.cityDisplay{
+    font-size: 5rem;
+    font-weight: bold;
+    color:white;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+
+}
+.tempDisplay{
+    font-size: 4rem;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 20px;
+}
+.humidity{
+    margin-bottom: 2px;
+    font-weight: bold;
+    color:white;
+}
+.description{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-style: italic;
+    color: rgb(8, 8, 85);
+}
+.weatherEmoji{
+    font-size: 5rem;
+    margin-bottom: 18px;
+}
+.error{
+    color: red;
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+@media (max-width:500px) {
+   h1 {
+        font-size: 2rem;
+    }
+    form {
+        flex-direction: column;
+    }
+    button {
+        width: 100%;
+    }
+    .card {
+        max-width: 330px;
+    }
+    .tempDisplay {
+        font-size: 3.2rem;
+    }
+}
